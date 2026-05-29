@@ -1,25 +1,13 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="T Sports" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/12/t-sports.jpg" group-title="Sports",T Sports
-https://tvsen7.aynaott.com/tsports-hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/wildearth.com",Wild Earth
+https://wildearth-plex.amagi.tv/master.m3u8
 
-#EXTINF:-1 tvg-name="Kids Pang TV" tvg-logo="https://logo.clearbit.com/kidspangtv.com" group-title="Kids",Kids Pang TV
-https://newidco-kidspangtv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/junglebook.tv",Discovery
+https://sm-monirul.top/Toffee/live.php?id=a1c4e01414e7&e=.m3u8
 
-#EXTINF:-1 tvg-name="PBD Kids" tvg-logo="https://logo.clearbit.com/pbdkids.com" group-title="Kids",PBD Kids
-https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/junglebook.tv",Discovery Invist
+https://sm-monirul.top/Toffee/live.php?id=6789650f5629&e=.m3u8
 
-#EXTINF:-1 tvg-name="Motu Patlu" tvg-logo="https://logo.clearbit.com/motupatlu.com" group-title="Kids",Motu Patlu
-https://cloudfrontnet.vercel.app/tplay/playout/209622/master.m3u8
-
-#EXTINF:-1 tvg-name="Jungle Book" tvg-logo="https://logo.clearbit.com/junglebook.tv" group-title="Kids",Jungle Book
-https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-
-#EXTINF:-1 tvg-name="Pogo" tvg-logo="https://logo.clearbit.com/pogo.com" group-title="Kids",Pogo
-https://sm-monirul.top/Toffee/live.php?id=38060f0d4077&e=.m3u8
-
-#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="https://logo.clearbit.com/discoverykids.com" group-title="Kids",Discovery Kids
-https://sm-monirul.top/Toffee/live.php?id=1fe9cf550c24&e=.m3u8
-
-#EXTINF:-1 tvg-name="GoplaBhar" tvg-logo="https://logo.clearbit.com/goplabhar.com" group-title="Kids",GoplaBhar
-https://cloudfrontnet.vercel.app/tplay/playout/209611/master.m3u8
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/junglebook.tv",Animal Plants
+https://sm-monirul.top/Toffee/live.php?id=52d1df2fdb80&e=.m3u8
